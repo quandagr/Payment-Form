@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+body{
+  @apply dark:bg-gray-500
+  
+}
